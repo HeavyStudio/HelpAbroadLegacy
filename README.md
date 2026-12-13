@@ -1,6 +1,6 @@
 # Help Abroad
 
-# Help Abroad
+> **Note:** this is the first version of the app. A V2, rewritten from scratch, is being considered.
 
 Help Abroad est une application Android native développée en Kotlin qui fournit les numéros d'urgence pour les pays du monde entier. Conçue pour les voyageurs et les expatriés, elle est entièrement accessible hors connexion grâce à sa base de données embarquée.
 
